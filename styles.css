@@ -1,0 +1,19 @@
+.divLink {
+    background-color: brown;
+padding: 150px 90px;
+box-shadow: 10px 10px 5px;
+color:rgb(135, 134, 134)
+}
+
+p{
+    color: azure;
+    text-shadow: -7px -4px 2px #001eff
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
